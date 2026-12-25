@@ -12,13 +12,6 @@
   overflow-y: auto;
 }
 
-#header .profile img {
-  margin: 15px auto;
-  display: block;
-  width: 120px;
-  border: 8px solid #2c2f3f;
-}
-
 #header .profile h1 {
   font-size: 24px;
   margin: 0;
@@ -27,11 +20,6 @@
   -moz-text-align-last: center;
   text-align-last: center;
   font-family: "Poppins", sans-serif;
-}
-
-#header .profile h1 a, #header .profile h1 a:hover {
-  color: #fff;
-  text-decoration: none;
 }
 
 #header .profile .social-links a {
@@ -111,7 +99,6 @@
   text-decoration: none;
   color: #fff;
 }
-
 
 .nav-menu li:hover i, .nav-menu .active > i, .nav-menu .active:hover > i {
   color: #149ddd;

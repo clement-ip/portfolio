@@ -3,14 +3,6 @@
   overflow: hidden;
 }
 
-.skills .skills-title{
-  font-size: 26px;
-  font-weight: 700;
-  margin-top: 5px;
-  margin-bottom: px;
-  color: #050d18;
-}
-
 .skills h6{
   font-weight: bold;
   padding-bottom: 10px;
@@ -30,11 +22,6 @@
   font-weight: 600;
   font-family: "Poppins", sans-serif;
   color: #050d18;
-}
-
-.skills .progress .skill .val {
-  float: right;
-  font-style: normal;
 }
 
 .skills .progress-bar-wrap {
