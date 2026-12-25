@@ -3,13 +3,13 @@
   font-weight: 700;
   margin-top: 20px;
   margin-bottom: 20px;
-  color: #050d18;
+  color: var(--color-text-dark);
 }
 
 .resume .resume-item {
   padding: 0 0 5px 20px;
   margin-top: -2px;
-  border-left: 2px solid #1f5297;
+  border-left: 2px solid var(--color-timeline);
   position: relative;
 }
 
@@ -18,8 +18,8 @@
   font-size: 18px;
   font-weight: 600;
   text-transform: uppercase;
-  font-family: "Poppins", sans-serif;
-  color: #050d18;
+  font-family: var(--font-accent);
+  color: var(--color-text-dark);
   margin-bottom: 10px;
 }
 
@@ -53,5 +53,5 @@
   left: -9px;
   top: 0;
   background: #fff;
-  border: 2px solid #1f5297;
+  border: 2px solid var(--color-timeline);
 }

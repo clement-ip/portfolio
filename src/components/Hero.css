@@ -41,7 +41,7 @@
   color: #fff;
   margin-bottom: 50px;
   font-size: 26px;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-accent);
   padding-left: 1px;
   padding-right: 1px;
 }
@@ -50,7 +50,7 @@
   color: #fff;
   padding-bottom: 4px;
   letter-spacing: 1px;
-  border-bottom: 3px solid #149ddd;
+  border-bottom: 3px solid var(--color-primary);
 }
 
 @media (min-width: 1024px) {

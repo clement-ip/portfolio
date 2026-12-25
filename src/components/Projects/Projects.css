@@ -81,7 +81,7 @@
 }
 
 .portfolio .portfolio-wrap .portfolio-links a + a {
-  border-left: 1px solid #37b3ed;
+  border-left: 1px solid var(--color-primary-light);
 }
 
 .portfolio .portfolio-wrap:hover::before {

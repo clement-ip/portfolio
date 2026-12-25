@@ -79,7 +79,7 @@
 }
 
 .testimonials .owl-dot.active {
-  background-color: #149ddd !important;
+  background-color: var(--color-primary) !important;
 }
 
 @media (max-width: 767px) {

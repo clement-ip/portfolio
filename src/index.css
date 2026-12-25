@@ -1,22 +1,36 @@
+:root {
+  --color-primary: #149ddd; /* links, buttons and highlights */
+  --color-primary-light: #37b3ed; /* hover */
+  --color-title: #173b6c; /* section titles */
+  --color-text-dark: #050d18; /* resume, skills and contact headings */
+  --color-timeline: #1f5297; /* resume timeline */
+  --color-sidebar: #040b14; /* sidebar and footer background */
+  --color-nav-text: #a8a9b4; /* nav menu text */
+
+  --font-body: "Open Sans", sans-serif;
+  --font-heading: "Raleway", sans-serif;
+  --font-accent: "Poppins", sans-serif;
+}
+
 /*--------------------------------------------------------------
 # General
 --------------------------------------------------------------*/
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--font-body);
   color: #272829;
 }
 
 a {
-  color: #149ddd;
+  color: var(--color-primary);
 }
 
 a:hover {
-  color: #37b3ed;
+  color: var(--color-primary-light);
   text-decoration: none;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-heading);
 }
 
 /*--------------------------------------------------------------
@@ -41,7 +55,7 @@ section {
   margin-bottom: 20px;
   padding-bottom: 20px;
   position: relative;
-  color: #173b6c;
+  color: var(--color-title);
 }
 
 .section-title h2::after {
@@ -50,7 +64,7 @@ section {
   display: block;
   width: 50px;
   height: 3px;
-  background: #149ddd;
+  background: var(--color-primary);
   bottom: 0;
   left: 0;
 }
