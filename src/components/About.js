@@ -1,4 +1,5 @@
 import React from 'react';
+import './About.css';
 // import Icofont from 'react-icofont';
 
 function About(){

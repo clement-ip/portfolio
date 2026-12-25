@@ -1,5 +1,6 @@
 import React from 'react';
 import Typewriter from 'typewriter-effect';
+import './Hero.css';
 // import { Link } from 'react-scroll';
 
 function Hero(){

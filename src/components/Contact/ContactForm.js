@@ -1,6 +1,7 @@
 import React from 'react';
 import { useForm } from "react-hook-form";
 import { useForm as useFormspree } from "@formspree/react";
+import './ContactForm.css';
 
 const formspreeId = process.env.REACT_APP_FORMSPREE_URL;
 

@@ -1,5 +1,6 @@
 import React from 'react';
 import ProjectData from "./Projects.json";
+import './Projects.css';
 
 function Projects(){
 

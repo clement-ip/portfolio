@@ -1,5 +1,6 @@
 import React from 'react';
 import Icofont from 'react-icofont';
+import './Services.css';
 
 function Services(){
     return(

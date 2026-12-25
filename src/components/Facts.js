@@ -1,5 +1,6 @@
 import React from 'react';
 import Icofont from 'react-icofont';
+import './Facts.css';
 
 function Facts(){
     return(

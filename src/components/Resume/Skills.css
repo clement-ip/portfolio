@@ -1,0 +1,50 @@
+.skills{
+  padding: 20px 0 0 0;
+  overflow: hidden;
+}
+
+.skills .skills-title{
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 5px;
+  margin-bottom: px;
+  color: #050d18;
+}
+
+.skills h6{
+  font-weight: bold;
+  padding-bottom: 10px;
+}
+
+.skills .progress {
+  height: 50px;
+  display: block;
+  background: none;
+}
+
+.skills .progress .skill {
+  padding: 10px 0;
+  margin: 0 0 6px 0;
+  text-transform: uppercase;
+  display: block;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  color: #050d18;
+}
+
+.skills .progress .skill .val {
+  float: right;
+  font-style: normal;
+}
+
+.skills .progress-bar-wrap {
+  background: #dce8f8;
+}
+
+.skills .progress-bar {
+  width: 1px;
+  height: 10px;
+  transition: .9s;
+  animation: 0.5s;
+  background-color: #149ddd;
+}

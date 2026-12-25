@@ -1,6 +1,7 @@
 import React from 'react';
 import Icofont from 'react-icofont';
 import ContactForm from './ContactForm';
+import './Contact.css';
 
 function Contact(){
     return(

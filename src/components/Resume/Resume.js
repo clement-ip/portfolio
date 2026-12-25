@@ -2,6 +2,7 @@ import React from "react";
 import Icofont from 'react-icofont';
 import ResumeData from "./Resume.json";
 import Skills from "./Skills";
+import './Resume.css';
 
 function Resume(){
 

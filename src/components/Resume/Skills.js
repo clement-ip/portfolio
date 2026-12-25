@@ -1,5 +1,6 @@
 import React from "react";
 import SkillsData from "./Skills.json";
+import './Skills.css';
 
 function Skills(){
     return(
