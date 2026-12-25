@@ -1,0 +1,82 @@
+name: Deploy site
+
+# Builds the site and publishes it to the gh-pages branch whenever main changes.
+# The values below are repository variables:
+# Settings > Secrets and variables > Actions > Variables
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      REACT_APP_EMAIL_URL: ${{ vars.REACT_APP_EMAIL_URL }}
+      REACT_APP_LINKEDIN_URL: ${{ vars.REACT_APP_LINKEDIN_URL }}
+      REACT_APP_GITHUB_URL: ${{ vars.REACT_APP_GITHUB_URL }}
+      REACT_APP_INSTAGRAM_URL: ${{ vars.REACT_APP_INSTAGRAM_URL }}
+      REACT_APP_RESUME_URL: ${{ vars.REACT_APP_RESUME_URL }}
+      REACT_APP_FORMSPREE_URL: ${{ vars.REACT_APP_FORMSPREE_URL }}
+    steps:
+      # Stop before building if a value is missing or mistyped, so broken links never go live.
+      - name: Check site settings
+        run: |
+          failed=0
+          check() {
+            if [[ -z "${!1}" ]]; then
+              echo "::error::$1 is not set in the repository variables"
+              failed=1
+            elif [[ ! "${!1}" =~ $2 ]]; then
+              echo "::error::$1 should be $3, without quotes or spaces"
+              failed=1
+            fi
+          }
+          check REACT_APP_EMAIL_URL '^mailto:[^[:space:]\"]+@[^[:space:]\"]+$' "a mailto: link"
+          for name in LINKEDIN GITHUB INSTAGRAM RESUME; do
+            check "REACT_APP_${name}_URL" '^https://[^[:space:]\"]+$' "an https:// link"
+          done
+          check REACT_APP_FORMSPREE_URL '^[A-Za-z0-9]+$' "the form ID only"
+          exit $failed
+
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build
+        run: npm run build
+        env:
+          CI: false # match local builds, where lint warnings don't fail the build
+
+      - name: Publish to gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          npx gh-pages -d build -m "Deploy ${GITHUB_SHA}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # Pushes made with the workflow token may not start a Pages build on their own.
+      - name: Ask GitHub Pages to publish
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}
