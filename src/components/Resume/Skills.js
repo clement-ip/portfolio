@@ -8,7 +8,7 @@ function Skills(){
 
                 <div className="section-title">
                 <h3><b>Skills</b></h3>
-                <p>My strongholds are in Web Development and Computational Mathematics, but I am always actively enhancing my knowledge in other technical fields such as Data Science and Infomational Technology.</p>
+                <p>My focus is on IT support, systems and cybersecurity, backed by experience in web development and data analysis.</p>
                 </div>
 
                 <div className="row skills-content">
