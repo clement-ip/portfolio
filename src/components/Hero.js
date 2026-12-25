@@ -1,6 +1,6 @@
 import React from 'react';
 import Typewriter from 'typewriter-effect';
-import { Link } from 'react-scroll';
+// import { Link } from 'react-scroll';
 
 function Hero(){
     return(
@@ -28,11 +28,11 @@ function Hero(){
                     </div>
                 </div>
             </div>
-            <Link activeClass="active" to="about" spy={true} smooth={true} duration={1000}>
+            {/* <Link activeClass="active" to="about" spy={true} smooth={true} duration={1000}>
                 <div className="scroll-down">
                     <i className="icofont-simple-down"/>
                 </div>
-            </Link>
+            </Link> */}
         </section>
     );
 }
