@@ -55,5 +55,10 @@
   },
   "devDependencies": {
     "gh-pages": "^6.2.0"
+  },
+  "overrides": {
+    "react-icofont": {
+      "react": "$react"
+    }
   }
 }
