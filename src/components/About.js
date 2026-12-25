@@ -8,32 +8,57 @@ function About(){
 
                 <div className="section-title">
                     <h2>About Me</h2>
-                    <p><b>Oh hey! It's nice of you to stop by my website!</b></p>
+                    <p><b>Hey there! Nice of you to stop by!</b></p>
                 </div>
                 
                 <div className="row">
-                    <div className="col-lg-4" data-aos="fade-right">
+                    <div className="col-lg-3" data-aos="fade-right">
                         <img src="./assets/img/aboutWCT.jpg" className="img-fluid" alt=""/>
                     </div>
                     <div className="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
                         <p>
-                            My name is Clement, and I'm based out of Vancouver, BC, Canada. 
-                            I graduated from Simon Fraser University with a Bachelor's of Science in <b>Mathematics and Computing Science</b>.
+                            I'm Clement, based in Vancouver, BC, and graduated from Simon Fraser University with a Bachelor of Science in Mathematics and Computing Science. I'm passionate about technology and enjoy working at the intersection of technical problem-solving, systems, and user support.
                         </p>
-                        <p> 
-                            Though my studies, I developed a passion in <b>Data Science, Software Engineering/Development, and Information Technology</b>. As such, I am always on the lookout for exciting career opportunities in these particular fields of interest.
-                        </p>
+
                         <p>
-                            I also have a huge passion for <b>Web Development and Computational Mathematics</b> (hence my degree), but my interests also include fields such as <b>Hardware Design and Cybersecurity</b>.
+                            My background includes experience working with enterprise platforms such as Salesforce, SAP, Magento, Five9, and Microsoft 365 in fast-paced customer operations environments. Over time, I've developed a strong interest in IT operations, technical support, systems administration, and cybersecurity, particularly where technology and people intersect to improve workflows and solve real-world problems.
                         </p>
+                        {/* <p>
+                            Throughout my studies, I've found myself drawn to <strong>Data Science</strong> and <strong>Information Technology</strong>. These fields excite me, and I'm always looking for new and exciting career opportunities to dive deeper into them.
+                        </p> */}
+
                         <p>
-                            Outside of my main fields of study, I have over 10 years of <b>leadership and teamwork</b> experience in the non-profit sector, primarily with Scouts Canada. Additionally, if you've noticed my picture on the left, you will know that I have a love for the outdoors and have gone to many expedition and camps to see what nature can offer us! (Take a guess at where I went to!)
+                            While my academic foundation is rooted in computing science and mathematics, I've always enjoyed learning beyond the classroom — whether that's exploring networking concepts, building technical projects, troubleshooting systems, or staying current with emerging technologies.
                         </p>
+
+                        {/* <p>
+                            Alongside my core interests, I also love <strong>Web Development</strong> and <strong>Computational Mathematics</strong> (yep, that's what my degree is all about!). But that's not all—I'm also really interested in <strong>Hardware Design</strong> and <strong>Cybersecurity</strong>, and I'm always exploring new ideas and learning more.
+                        </p> */}
+
                         <p>
-                            I also really enjoy photography. Whether it's taking pictures of nice views, to doing photoshoots with people and/or events, to simple abstract photo taking, I like them all! While currently it is only a hobby of mine, maybe sometime down the road it might become something of a service for everyone so stay tuned!</p>
-                        <p>
-                            Let's have a chat if we share any interests! Whether it's through a meal, cup of coffee, or just a simple get together and hang, I really cherish and enjoy <b>dialogue and conversations</b> between one another, both online and in-person (when it's safe to do so given the current circumstances).
+                            Outside of tech, I bring over 10 years of leadership and teamwork experience through Scouts Canada, where I've had the opportunity to work alongside incredible people, develop communication and mentoring skills, and grow as both a leader and collaborator.
                         </p>
+
+                        {/* <p>
+                            When I'm not immersed in tech, I bring over 10 years of <strong>leadership and teamwork</strong> experience, mainly through my time with Scouts Canada. I've had the chance to grow and learn by working with some incredible people, and it's something that's really shaped who I am today. And if you've noticed my picture to the left, you'll know I'm an outdoor enthusiast! I love going on expeditions, camping, and simply appreciating nature's beauty.
+                        </p> */}
+
+                        <p>
+                            I'm also an outdoor enthusiast who enjoys camping, expeditions, and exploring nature whenever possible. Photography is another creative outlet of mine, whether it's capturing landscapes, portraits, or experimenting with abstract compositions.
+                        </p>
+
+                        {/* <p>
+                            Oh, and I'm also into photography! Whether it's capturing stunning landscapes, snapping portraits, or playing around with abstract shots, I'm always up for exploring new ways to express myself through a lens. While it's currently a hobby, I might turn it into something more in the future, so stay tuned!
+                        </p> */}
+
+                        <p>
+                            I always enjoy connecting with new people, sharing ideas, and having meaningful conversations — whether it's about technology, the outdoors, or anything in between.
+                        </p>
+
+                        {/* <p>
+                            If any of this resonates with you, let's connect! Whether it's grabbing a coffee, chatting over a meal, or just hanging out, I really value good conversations and love getting to know new people.
+                        </p> */}
+
                         {/* <h3>UI/UX Designer &amp; Web Developer.</h3>
                         <p className="font-italic">
                             Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
