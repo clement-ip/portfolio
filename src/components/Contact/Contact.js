@@ -10,7 +10,7 @@ function Contact(){
 
                 <div className="section-title">
                     <h2>Contact</h2>
-                    <p>If you would like to connect with me, my personal information is listed below. Alternatively, you can fill out the form and I will get back to you at my earliest convienience.</p>
+                    <p>If you would like to connect with me, my personal information is listed below. Alternatively, you can fill out the form and I will get back to you at my earliest convenience.</p>
                 </div>
 
                 <div className="row" data-aos="fade-down">
