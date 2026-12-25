@@ -5,7 +5,8 @@ My Personal Website, built in React.
 ## Installation Instructions
 
 1. Clone this repository.
-2. Run `npm install && npm start`
+2. Copy `.env.example` to `.env` and fill in the values.
+3. Run `npm install && npm start`
 
 
 ## Technical Notes

@@ -2,8 +2,23 @@ import React from 'react';
 import { useForm } from "react-hook-form";
 import { useForm as useFormspree } from "@formspree/react";
 
+const formspreeId = process.env.REACT_APP_FORMSPREE_URL;
+
 function ContactForm(){
-    const [serverState, sendToFormspree] = useFormspree(process.env.REACT_APP_FORMSPREE_URL);
+    // useFormspree throws without a form ID, which would take down the whole page.
+    if (!formspreeId) {
+        return(
+            <div className="email-form">
+                <p className="mb-0">The contact form is currently unavailable. Please reach out using one of the options above.</p>
+            </div>
+        );
+    }
+
+    return <FormspreeForm/>;
+}
+
+function FormspreeForm(){
+    const [serverState, sendToFormspree] = useFormspree(formspreeId);
     const { register, handleSubmit, errors } = useForm();
  
     if (serverState.succeeded) {
@@ -78,7 +93,7 @@ function ContactForm(){
                         required: true
                     })}
                 />
-                {errors._subject && <div className="validate">This field is required.</div> }
+                {errors.message && <div className="validate">This field is required.</div> }
             </div>
             <div className="text-center">
                 <button type="submit">Send Message</button>
