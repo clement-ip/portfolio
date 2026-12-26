@@ -1,11 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-scroll';
 import { animateScroll as scroll } from 'react-scroll';
+import useActiveSection from '../useActiveSection';
 import './Header.css';
+
+// In page order
+const SECTIONS = ['about', 'resume', 'projects', 'contact'];
 
 
 function Header(props){
     const [menuState, setMenuState] = useState(props);
+    const [activeSection, selectSection] = useActiveSection(SECTIONS);
 
     useEffect(() => {
         setMenuState(props);
@@ -13,6 +18,11 @@ function Header(props){
 
     function scrollToTop() {
         scroll.scrollToTop();
+    }
+
+    function handleNavClick(section) {
+        selectSection(section);
+        menuState.toggle();
     }
 
     return(
@@ -52,17 +62,17 @@ function Header(props){
                             </Link>
                         </li> */}
                         <li>
-                            <Link onClick={menuState.toggle} activeClass="active" to="about" spy={true} smooth={true} duration={900}>
+                            <Link onClick={() => handleNavClick("about")} className={activeSection === "about" ? "active" : undefined} to="about" smooth={true} duration={900}>
                                 <i className="bx bx-user"/><span>About</span>
                             </Link>
                         </li>
                         <li>
-                            <Link onClick={menuState.toggle} activeClass="active" to="resume" spy={true} smooth={true} duration={900}>
+                            <Link onClick={() => handleNavClick("resume")} className={activeSection === "resume" ? "active" : undefined} to="resume" smooth={true} duration={900}>
                                 <i className="bx bx-file"/><span>Resumé</span>
                             </Link>
                         </li>
                         <li>
-                            <Link onClick={menuState.toggle} activeClass="active" to="projects" spy={true} smooth={true} duration={900}>
+                            <Link onClick={() => handleNavClick("projects")} className={activeSection === "projects" ? "active" : undefined} to="projects" smooth={true} duration={900}>
                                 <i className="bx bx-book-content"/><span>Projects</span>
                             </Link>
                         </li>
@@ -72,7 +82,7 @@ function Header(props){
                             </Link>
                         </li>  */}
                         <li>
-                            <Link onClick={menuState.toggle} activeClass="active" to="contact" spy={true} smooth={true} duration={900}>
+                            <Link onClick={() => handleNavClick("contact")} className={activeSection === "contact" ? "active" : undefined} to="contact" smooth={true} duration={900}>
                                 <i className='bx bx-message-square-edit'/><span>Contact</span>
                             </Link>
                         </li>
