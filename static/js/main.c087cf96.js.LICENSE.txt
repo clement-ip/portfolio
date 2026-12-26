@@ -4,17 +4,6 @@ object-assign
 @license MIT
 */
 
-/*!
- * jQuery JavaScript Library v3.7.1
- * https://jquery.com/
- *
- * Copyright OpenJS Foundation and other contributors
- * Released under the MIT license
- * https://jquery.org/license
- *
- * Date: 2023-08-28T13:37Z
- */
-
 /*! *****************************************************************************
 Copyright (c) Microsoft Corporation.
 
@@ -31,12 +20,6 @@ PERFORMANCE OF THIS SOFTWARE.
 ***************************************************************************** */
 
 /*! regenerator-runtime -- Copyright (c) 2014-present, Facebook, Inc. -- license (MIT): https://github.com/facebook/regenerator/blob/main/LICENSE */
-
-/**
-      * VenoBox 2.1.8
-      * Copyright 2013-2024 Nicola Franchini
-      * @license: https://github.com/nicolafranchini/VenoBox/blob/master/LICENSE
-      */
 
 /** @license React v0.20.2
  * scheduler.production.min.js
