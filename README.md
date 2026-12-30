@@ -13,7 +13,7 @@ My Personal Website, built in React.
 
 | Section | File |
 |---|---|
-| About Me | `src/components/About.md` (Markdown) |
+| About Me | `src/components/About/About.md` (Markdown) |
 | Resumé | `src/components/Resume/Resume.json` |
 | Skills | `src/components/Resume/Skills.json` |
 | Projects | `src/components/Projects/Projects.json` |

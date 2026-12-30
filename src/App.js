@@ -2,18 +2,18 @@ import React, { useState } from "react";
 // import { animateScroll as scroll } from 'react-scroll';
 // import { fadeIn, fadeOut } from 'react-animations';
 
-import About from './components/About';
-import BackToTop from './components/BackToTop'
+import About from './components/About/About';
+import BackToTop from './components/BackToTop/BackToTop'
 import Contact from './components/Contact/Contact';
-// import Facts from './components/Facts';
-import Footer from './components/Footer';
-import Header from './components/Header';
-import Hero from './components/Hero';
+// import Facts from './components/Facts/Facts';
+import Footer from './components/Footer/Footer';
+import Header from './components/Header/Header';
+import Hero from './components/Hero/Hero';
 import Projects from './components/Projects/Projects';
 import Resume from './components/Resume/Resume';
-// import Services from './components/Services';
+// import Services from './components/Services/Services';
 // import Skills from './components/Resume/Skills';
-// import Testimonials from './components/Testimonials';
+// import Testimonials from './components/Testimonials/Testimonials';
 import AOS from 'aos';
 
 import './App.css';

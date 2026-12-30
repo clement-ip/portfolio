@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-scroll';
 import { animateScroll as scroll } from 'react-scroll';
-import useActiveSection from '../useActiveSection';
+import useActiveSection from './useActiveSection';
 import './Header.css';
 
 // In page order
